@@ -1,8 +1,8 @@
-# 🐦 Flappy Bird
+#  Flappy Bird
 
 Juego inspirado en Flappy Bird, desarrollado en Python con Pygame Zero. El proyecto fue creado en Kodland y organizado en Visual Studio Code con Git para el control de versiones.
 
-## 🎮 Características
+##  Características
 
 - Menú principal.
 - Dos niveles de juego.
@@ -11,14 +11,14 @@ Juego inspirado en Flappy Bird, desarrollado en Python con Pygame Zero. El proye
 - Sistema de vidas.
 - Botones interactivos.
 
-## 🛠️ Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - Python
 - Pygame Zero
 - Visual Studio Code
 - Git y GitHub
 
-## 📂 Estructura del proyecto
+##  Estructura del proyecto
 
 ```text
 flappy_bird/
@@ -31,7 +31,7 @@ flappy_bird/
 └── README.md
 ```
 
-## 🚀 Cómo ejecutar el juego
+##  Cómo ejecutar el juego
 
 ### 1. Instalar las dependencias
 
@@ -52,11 +52,11 @@ $env:PYTHONUTF8 = "1"
 python -m pgzero main.py
 ```
 
-## 🎯 Objetivo
+##  Objetivo
 
 Superar los obstáculos, conservar las vidas y completar los niveles.
 
-## 📚 Aprendizajes
+##  Aprendizajes
 
 Con este proyecto practiqué
 
