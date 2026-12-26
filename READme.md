@@ -66,6 +66,7 @@ Con este proyecto practiqué
 - Lógica de juego y detección de colisiones.
 - Control de versiones con Git.
 
-## 👨‍💻 Autor
+##  Autor
+Kaira Muñoz
 
 Proyecto realizado como parte de mi aprendizaje en Kodland.
